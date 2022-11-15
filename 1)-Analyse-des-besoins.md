@@ -33,18 +33,18 @@ Les poulets étant élevé à l’air libre ont pour habitude le soir d’aller 
 * de detecter toute présence d'animax intrui telque des renards
 
 
-5. Contraintes 
+### 5. Contraintes 
  Le client  n’ayant pas de connaissance en informatique et en électronique n’a aucune préférence en ce qui concerne le langage de programmation et les outils à utiliser.
 
 
 
 # Contacts avec le client
 
-1. Organisation des interactions
+### 1. Organisation des interactions
 
-2. Compte-rendu des contacts avec le client
+### 2. Compte-rendu des contacts avec le client
 
-3. Compte-rendu des contacts avec le client
+### 3. Compte-rendu des contacts avec le client
 
 
 | Date         | Eléments discutés     | Feedback du client |
