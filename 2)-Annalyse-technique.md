@@ -20,9 +20,18 @@ Il est utilisé dans le cadre de ce projet comme langage de programmation de l'a
 # Choix des outils
 * ESP8266
 
+
+![esp8266](https://www.aranacorp.com/wp-content/uploads/nodemcu-v3-esp8266.jpg)
+
+
  Etant donné que le but de ce projet soit de pouvoir commander des éléments à de très grande distance, j'ai opté pour ce projet d'utiliser l'ESP8266.
 Qu'est ce que l'ESP8266 ? C'est un circuit intégré à microcontrôleur avec connexion Wi-Fi; il contient un module ESP-12E contenant un microprocesseur 32bits. Il intègre un émetteur-récepteur WiFi ce qui lui permet de se connecter à des réseaux existants ou bien de mettre en place son propre réseau.
 # Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.
+
+
+*  PIR AM312 
+
+Chaque objet en notre possession dégage des ondes infrarouges. Si ces ondes sont cachées par un individu, ou même, par autre chose, le dispositif PIR détecte immédiatement un changement. Les données qu'il reçoit ne sont plus les mêmes. L'environnement analysé en amont par le système a été modifié.
 
 ## A venir
 # Base de données
