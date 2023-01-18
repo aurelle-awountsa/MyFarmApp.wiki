@@ -26,11 +26,11 @@ Il est utilisé dans le cadre de ce projet comme langage de programmation de l'a
 
  Etant donné que le but de ce projet soit de pouvoir commander des éléments à de très grande distance, j'ai opté pour ce projet d'utiliser l'ESP8266.
 Qu'est ce que l'ESP8266 ? C'est un circuit intégré à microcontrôleur avec connexion Wi-Fi; il contient un module ESP-12E contenant un microprocesseur 32bits. Il intègre un émetteur-récepteur WiFi ce qui lui permet de se connecter à des réseaux existants ou bien de mettre en place son propre réseau.
-# Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.
+# Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.<br>
 
+*  PIR AM312
 
-*  PIR AM312 
-
+![PIR](https://circuit.rocks/image/cache/product/AB717/pir-micro-motion-detection-sensor-am312-1665-970x728.jpg)
 Chaque objet en notre possession dégage des ondes infrarouges. Si ces ondes sont cachées par un individu, ou même, par autre chose, le dispositif PIR détecte immédiatement un changement. Les données qu'il reçoit ne sont plus les mêmes. L'environnement analysé en amont par le système a été modifié.
 
 ## A venir
