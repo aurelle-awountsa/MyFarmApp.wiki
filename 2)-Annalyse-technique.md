@@ -15,10 +15,15 @@ En ce qui concerne la programmation mobil, je partirai sur du **Java**
 
  Défini à l'origine comme un langage de programmation, Java a évolué pour devenir un ensemble cohérent d'éléments techniques et non techniques.
 Java est un langage de programmation populaire et est utilisé à grande échelle dans le monde entier pour le développement d'applications. Il présente des avantages tels que l'extensibilité, la gestion de la mémoire, la haute sécurité.
+Il est utilisé dans le cadre de ce projet comme langage de programmation de l'application mobile .
 
 # Choix des outils
-## A venir
-# Schéma des circuits
+* ESP8266
+
+ Etant donné que le but de ce projet soit de pouvoir commander des éléments à de très grande distance, j'ai opté pour ce projet d'utiliser l'ESP8266.
+Qu'est ce que l'ESP8266 ? C'est un circuit intégré à microcontrôleur avec connexion Wi-Fi; il contient un module ESP-12E contenant un microprocesseur 32bits. Il intègre un émetteur-récepteur WiFi ce qui lui permet de se connecter à des réseaux existants ou bien de mettre en place son propre réseau.
+# Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.
+
 ## A venir
 # Base de données
 ## A venir
