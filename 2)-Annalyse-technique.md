@@ -18,22 +18,44 @@ Java est un langage de programmation populaire et est utilisé à grande échell
 Il est utilisé dans le cadre de ce projet comme langage de programmation de l'application mobile .
 
 # Choix des outils
-* ESP8266
+
+### ESP8266
+
+<img src= "https://www.aranacorp.com/wp-content/uploads/nodemcu-v3-esp8266.jpg" height = 100 width = 100>
 
 
-![esp8266](https://www.aranacorp.com/wp-content/uploads/nodemcu-v3-esp8266.jpg)
-
-
- Etant donné que le but de ce projet soit de pouvoir commander des éléments à de très grande distance, j'ai opté pour ce projet d'utiliser l'ESP8266.
+Etant donné que le but de ce projet soit de pouvoir commander des éléments à de très grande distance, j'ai opté pour ce projet d'utiliser l'ESP8266.
 Qu'est ce que l'ESP8266 ? C'est un circuit intégré à microcontrôleur avec connexion Wi-Fi; il contient un module ESP-12E contenant un microprocesseur 32bits. Il intègre un émetteur-récepteur WiFi ce qui lui permet de se connecter à des réseaux existants ou bien de mettre en place son propre réseau.
-# Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.<br>
+Schéma des circuits. En plus simple, c'est grace à ce module que la communication se fera entre l'application mobile connecté à un réseau( 4G, 5G ou WIFI) et le circuit à commander.
 
-*  PIR AM312
+### PIR AM312
 
-![PIR](https://circuit.rocks/image/cache/product/AB717/pir-micro-motion-detection-sensor-am312-1665-970x728.jpg)
+
+<img src= "https://circuit.rocks/image/cache/product/AB717/pir-micro-motion-detection-sensor-am312-1665-970x728.jpg" height = 100 width = 100>
+
 Chaque objet en notre possession dégage des ondes infrarouges. Si ces ondes sont cachées par un individu, ou même, par autre chose, le dispositif PIR détecte immédiatement un changement. Les données qu'il reçoit ne sont plus les mêmes. L'environnement analysé en amont par le système a été modifié.
 
-## A venir
-# Base de données
-## A venir
+###  GL5516 LDR 5-10K
+<img src= "https://m.media-amazon.com/images/I/31ce3VeouYS._SL1000_.jpg" height = 100 width = 100>
 
+Une photorésistance est un composant électronique dont la résistivité varie en fonction de la quantité de lumière incidente; plus elle est éclairée, plus sa résistivité baisse. Dans le cadre de ce projet,  nous allons l'utilisé comme détecteur de luminosité c'est-à-dire lorsque l'obscurité sera présente ( tombé de la nuit) sa resitance augmentera et nous pourrions dans ce cas activé l'éclairage externe .
+
+### DHT22
+<img src = "https://nshopvn.com/wp-content/uploads/2019/03/module-cam-bien-do-am-nhiet-do-dht22-5cl3-4-600x600.jpg" width = 100 height= 100>
+
+ Le DHT22 est un capteur à bas cout permettant d'acquérir une température et une humidité ambiante d'une manière numérique. Il utilise un capteur d'humidité capacitif et une thermistance pour mesurer la temérature et l'humidité de l'air et la transmet d'une manière numérique sur un bus série
+
+### XKC-Y25
+<img src=" https://m.media-amazon.com/images/I/51Oqz0wh+zL._AC_SL1001_.jpg" width= 100 height= 100>
+
+Il permet  de detecter le niveau de liquide dans un recipient et il nous servira ici à detecter le niveau dans le reservoir à eau afin de savoir quelle quantité il reste.
+### HX711
+
+<img src="https://m.media-amazon.com/images/I/510Fp2TEHrL._SX522_.jpg" width= 100 height= 100>
+
+La circuit intégré HX711 aussi appelé "Load Cell Amplifier" (amplificateur de charge) est utilisé pour mesurer une cellule de charge et, par conséquent, mesurer un poids.Il nous permettra de mesurer la quantité de nourriture dans les mangeoires afin de savoir quelle quantité( quel poids) est suffisant.
+
+# Base de données
+## Firebase
+
+Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application. Il propose d'héberger en NoSQL et en temps réel des bases de données, du contenu, de l'authentification sociale, et des notifications, ou encore des services, tel que par exemple un serveur de communication temps réel. Nous l'utiliserons dans le cadre de ce projet pour sa base de données en temps réel car pour ce projet, nous voulons recevoir les informations en temps réel
